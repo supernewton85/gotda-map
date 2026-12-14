@@ -1,0 +1,19 @@
+{
+  "name": "gotda-map",
+  "version": "0.1.0",
+  "description": "시대와 연도로 거슬러 보는 유적 지도 — Cloudflare Workers + Leaflet",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "npm run validate && wrangler deploy",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>같은 자리, 다른 기억 — 시대별 유적 지도</title>
+  <meta name="description" content="지금 서 있는 자리에 예전엔 무엇이 있었는지, 시대와 연도로 거슬러 보는 유적 지도.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>같은 자리, 다른 기억</h1>
+    <div class="chips" id="chips" role="group" aria-label="시대"></div>
+  </header>
+
+  <div id="map" aria-label="유적 지도"></div>
+
+  <section class="timeline">
+    <label for="year">연도 <output id="yearOut"></output></label>
+    <input id="year" type="range" min="0" max="2026" step="1" value="2026">
+    <label class="ghost"><input id="showLost" type="checkbox" checked> 그 해에 없던 곳도 흐리게</label>
+  </section>
+
+  <aside class="panel" id="panel" hidden>
+    <button class="close" id="close" aria-label="닫기">×</button>
+    <div id="panelBody"></div>
+  </aside>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+:root {
+  --ink: #2b2925;
+  --paper: #f6f2ea;
+  --line: #d9d1c1;
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { display: grid; grid-template-rows: auto 1fr auto; background: var(--paper); }
+
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.bar h1 { font-size: 17px; margin: 0; letter-spacing: -0.02em; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+#map { min-height: 300px; }
+
+.timeline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 10px 14px; border-top: 1px solid var(--line); font-size: 14px; }
+.timeline input[type="range"] { flex: 1 1 240px; }
+.timeline output { font-variant-numeric: tabular-nums; font-weight: 600; }
+.ghost { color: #6b665c; }
+
+.pin { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 13px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.pin.lost { border-style: dashed; }
+.pin.absent { opacity: .28; }
+
+.panel { position: fixed; right: 12px; bottom: 76px; width: min(360px, calc(100vw - 24px)); max-height: 60vh; overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; z-index: 1000; box-shadow: 0 6px 24px rgba(0,0,0,.15); }
+.panel h2 { margin: 0 0 4px; font-size: 19px; }
+.panel .meta { color: #6b665c; font-size: 13px; margin: 0 0 10px; }
+.panel p { line-height: 1.65; margin: 0 0 10px; }
+.panel .close { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 22px; cursor: pointer; }
+.panel a { color: #245a8a; }
